@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaints</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: white;
+        }
+        h1 {
+            text-align: left;
+            color: black;
+        }
+        .type-section {
+            margin-bottom: 40px;
+        }
+        .complaints {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: maroon;
+        }
+        .complaint {
+            flex: 1 1 300px;
+            text-align: center;
+            background-color: white;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .complaint img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 5px;
+            border: 1px solid #ccc;
+        }
+        .complaint p {
+            font-size: 14px;
+            margin: 0;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Complaints</h1>
+    <div id="complaints-container">
+        <!-- Complaints will be inserted here dynamically -->
+    </div>
+
+    <script src="complaint.js"></script> <!-- Ensure the correct script file is linked -->
+</body>
+</html>

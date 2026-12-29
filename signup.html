@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up Form</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Raleway', sans-serif;
+        }
+
+        /* ===== HEADER STYLES ===== */
+        .floating-header {
+            position: fixed; /* Keeps the header at the top */
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #ffffff; /* White background */
+            padding: 15px 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 1000;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .header-logo {
+            height: 50px;
+            margin-right: 15px;
+        }
+
+        .header-center {
+            flex-grow: 1;
+            text-align: left;
+        }
+
+        .header-center .title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+            color: #000;
+        }
+
+        .header-center .tagline {
+            font-size: 14px;
+            color: #444;
+        }
+
+        .actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: nowrap;
+        }
+
+        .action-btn {
+            padding: 10px 15px;
+            border: none;
+            background-color: maroon;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .action-btn:hover {
+            background-color: #8b0000; /* Darker maroon for hover effect */
+        }
+
+        /* ===== BODY & FORM CENTERING ===== */
+        body {
+            background-color: #f9f9f9;
+            padding-top: 90px; /* To prevent content from hiding under the fixed header */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 400px;
+            background-color: white;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .header {
+            background-color: #d3d3d3;
+            padding: 10px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .captcha-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .captcha-box {
+            background-color: #f1f1f1;
+            font-weight: bold;
+            padding: 10px;
+            text-align: center;
+            min-width: 80px;
+        }
+
+        .refresh-icon {
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .sign-in {
+            background-color: maroon;
+        }
+
+        .sign-in:hover {
+            background-color: #8b0000;
+        }
+
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f9f9f9;
+}
+
+.form-container {
+    width: 400px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    background-color: maroon;
+    padding: 10px;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 10px;
+    background-color: maroon;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.tab-btn.active {
+    background-color: white;
+    color: maroon;
+    border-bottom: 3px solid maroon;
+}
+
+.form-body {
+    padding: 20px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.password-instruction {
+    font-size: 12px;
+    color: maroon;
+    margin-bottom: 10px;
+}
+
+.or-text {
+    text-align: center;
+    font-weight: bold;
+    color: maroon;
+    margin: 15px 0;
+}
+
+.captcha-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.captcha-box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#captcha-code {
+    font-weight: bold;
+    font-size: 16px;
+    padding: 5px 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+}
+
+.refresh-captcha {
+    background-color: transparent;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.otp-btn {
+    width: 100%;
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.register-btn {
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.resend-otp-btn {
+    background-color: #fbe4e6;
+    color: maroon;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+    </style>
+  
+        
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="floating-header">
+        <div class="header-left">
+            <img src="images\multiple-use\header\logo.png" alt="Government Logo" class="header-logo">
+        </div>
+        <div class="header-center">
+            <h1 class="title"><span class="railmadad-text">RailMadad</span></h1>
+            <p class="tagline">For Inquiry, Assistance & Grievance Redressal</p>
+        </div>
+        <div class="header-right">
+            <div class="actions">
+                <a href="login.html"><button class="action-btn login-btn">Log In</button></a>
+                <a href="signup.html"><button class="action-btn signup-btn">Sign Up</button></a>
+               
+                <a href="service.html"><button class="action-btn signup-btn">About Us</button></a>
+                <a href="form.html"><button class="action-btn signup-btn">Grievance Form</button></a>
+                <a href="complaint.html"><button class="action-btn signup-btn">Complaints</button></a>
+                <a href="user_dashboard.php"><button class="action-btn">Track Complaint Status</button> </a>
+                <a href="admin_login.html"><button class="action-btn signup-btn">Admin Login</button></a>
+            </div>
+        </div>
+    </header>     
+    
+    <div class="form-container">
+        <div class="form-header">
+            <button class="tab-btn active">Complainant Login</button>
+            <button class="tab-btn">Create Account</button>
+        </div>
+        <form class="form-body" action="register.php" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Name" required>
+            
+            <p class="password-instruction">
+                Please enter a password that must be at least 8 characters long and contain at least a digit, a special character, a lowercase letter, and an uppercase letter.
+            </p>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Password" required>
+            
+            <label for="confirm-password">Confirm Password</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm Password" required>
+            
+            <label for="mobile-number">Mobile Number</label>
+            <input type="tel" id="mobile-number" name="mobile-number" placeholder="Mobile Number">
+            
+        
+            
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Email Address" required>
+            
+            
+            <button type="button" class="otp-btn">Send OTP</button>
+            
+            <label for="otp">OTP</label>
+            <input type="text" id="otp" name="otp" placeholder="OTP" required>
+            
+            <div class="form-footer">
+                <button type="submit" class="register-btn" >Register Now</button>
+                 
+            </div>
+        </form>
+    </div>
+    <script>
+        document.querySelector(".otp-btn").addEventListener("click", function() {
+            let email = document.getElementById("email").value;
+        
+            if (email === "") {
+                alert("Please enter an email address.");
+                return;
+            }
+        
+            let xhr = new XMLHttpRequest();
+            xhr.open("POST", "send_otp.php", true);
+            xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+        
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState === 4 && xhr.status === 200) {
+                    alert(xhr.responseText);
+                }
+            };
+        
+            xhr.send("email=" + encodeURIComponent(email));
+        });
+        </script>
+</body>
+</html>

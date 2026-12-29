@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Mirrored from devsaidul.com/tm2/html/citywall/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 23 Jan 2025 07:49:27 GMT -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>city Wall</title>
+    <!-- fav icon link -->
+    <link rel="shortcut icon" href="images/fav-icon/fav-logo.png" type="image/x-icon">
+    <!-- font awesome-->
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&amp;family=Jost:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;display=swap"
+        rel="stylesheet">
+    <!-- Link slick slider CSS -->
+    <link rel="stylesheet" href="css/slick.css">
+    <link rel="stylesheet" href="css/slick-theme.css">
+    <!-- letter animation -->
+    <link rel="stylesheet" href="css/cssanimation.min.css">
+    <!-- lordicon icons animation -->
+    <script src="../../../../cdn.lordicon.com/lordicon.js"></script>
+    <!-- AOS animation -->
+    <link href="../../../../unpkg.com/aos%402.3.1/dist/aos.css" rel="stylesheet">
+    <!-- bootstrap icons -->
+    <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/bootstrap-icons%401.11.3/font/bootstrap-icons.min.css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- css link -->
+    <link rel="stylesheet" href="css/style.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RailMadad</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        /* Floating header */
+        .floating-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #fafcfd;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .header-logo {
+            height: 50px;
+        }
+
+        .actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .action-btn {
+            padding: 10px 15px;
+            border: none;
+            background-color: maroon;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 20px;
+            width: 400px;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .close-btn:hover {
+            color: red;
+        }
+
+        iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- =====header section===== -->
+    <header class="floating-header">
+        <div class="header-left">
+            <img src="images\multiple-use\header\logo.png" alt="Government Logo" class="header-logo">
+        </div>
+        <div class="header-center">
+            <h1 class="title"><span class="railmadad-text">RailMadad</span></h1>
+            <p class="tagline">For Inquiry, Assistance & Grievance Redressal</p>
+        </div>
+        <div class="header-right">
+            <div class="actions">
+                <a href="login.html"><button class="action-btn login-btn">Log In</button></a>
+                <a href="signup.html"><button class="action-btn signup-btn">Sign Up</button></a>
+               
+                <a href="service.html"><button class="action-btn signup-btn">About Us</button></a>
+                <a href="form.html"><button class="action-btn signup-btn">Grievance Form</button></a>
+                <a href="complaint.html"><button class="action-btn signup-btn">Complaints</button></a>
+                <a href="user_dashboard.php"><button class="action-btn">Track Complaint Status</button> </a>
+                <a href="admin_login.html"><button class="action-btn signup-btn">Admin Login</button></a>
+            </div>
+        </div>
+    </header>                          
+                
+    <!-- =====main section===== -->
+    <main class="home-one">
+        <!-- =====Banner Section===== -->
+        <div class="banner">
+            <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="images-optimization position-relative ">
+                            <img src="images/multiple-use/banner/banner-one.jpg" class="d-block img-fluid " alt="...">
+                            <div class="cover-images-overlay">
+                                <div class="container">
+                                    <div class="banner-content ">
+                                        <div class="sentence-underline">
+                                            <div class="text-white banner-semi-title">Online Services
+                                            </div>
+                                        </div>
+                                        <h1 class="text-white my-3">
+                                            <span class="cssanimation lePopUp sequence">Enhancing RailMadad with AI</span>
+                                            <br>
+                                            <span class="cssanimation lePopUp sequence">-powered complaint management</span>
+                                        </h1>
+                                       
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="images-optimization position-relative ">
+                            <img src="images/multiple-use/banner/Lond.jpg" class="d-block img-fluid" alt="...">
+                            <div class="cover-images-overlay">
+                                <div class="container">
+                                    <div class="banner-content ">
+                                        <div class="sentence-underline">
+                                            <div class="text-white banner-semi-title"> Online Services
+                                            </div>
+                                        </div>
+                                        <h1 class="text-white my-3">
+                                            <span class="cssanimation lePopUp sequence">Enhancing RailMadad with AI</span>
+                                            <br>
+                                            <span class="cssanimation lePopUp sequence">-powered complaint management</span>
+                                        </h1>
+                                        
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- =====banner card===== -->
+        <div class="banner-card" data-aos="fade-up">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 row-cols-xl-4 row-cols-xxl-4 g-3">
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="images/multiple-use/banner-card/1.png"
+                                class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <a href="#">
+                                    <h4 class="card-title">Grievance Submission </h4>
+                                </a>
+                                <p class="card-text">Input fields for PNR, complaint type, date, and image upload.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="images/multiple-use/banner-card/2.png"
+                                class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <a href="#">
+                                    <h4 class="card-title">AI-Powered Image Validation
+                                </h4>
+                                </a>
+                                <p class="card-text">OpenCV checks image clarity; blurry images trigger alerts.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="images/multiple-use/banner-card/3.png"
+                                class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <a href="#">
+                                    <h4 class="card-title">Categorization
+                                        </h4>
+                                </a>
+                                <p class="card-text">Complaints are categorized based on the user’s selection and stored in the database.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="images/multiple-use/banner-card/4.png"
+                                class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <a href="#">
+                                    <h4 class="card-title">Display Complaints</h4>
+                                </a>
+                                <p class="card-text">Complaints are sorted and shown on the dashboard under appropriate categories.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        <!-- ======About Company section======= -->
+        <section class="about-company">
+            <div class="container">
+                <div class="row align-items-center py-4">
+                    <div class="col-12 col-md-12 col-lg-5 col-xl-5" data-aos="fade-up">
+                        <div class="images">
+                            <img class="img-fluid img-one" src="images/01_home/about-company/image-01.jpg" alt="">
+                            <img class="img-fluid img-tow left-slider" src="images/01_home/about-company/image-02.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                    <div class="remove-div one-first col-12 col-md-12 col-lg-7 col-xl-7" data-aos="fade-up">
+                        <div class="company-details">
+                            <div class="semi-title">
+                                <div class="animated-circles">
+                                    <div class="small-circle-start"></div>
+                                    <span class="title">About Us</span>
+                                </div>
+                            </div>
+                            <h2> <span class="cssanimation lePopUp sequence">Enhancing RailMadad with AI</span> <br>
+                                <span class="cssanimation lePopUp sequence">-powered complaint management</span>
+                            </h2>
+                            <p>The project would transform the grievance redressal system by use of artificial intelligence.
+                                AI solution to help the platform build a backend to register complaints with a user-friendly, AI-enabled image verification user interface. It efficiently allows users to log in or sign up, FAQs, and even grievance filing.
+                                The system makes certain that uploaded images are reviewed for clarity allowing instant feedback to ensure a seamless user journey.
+                                Using technologies like Flask, OpenCV and MySQL, the project is able to provide you with service that they can rely upon and user-friendly service.</p>
+
+                            
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ======Find Government Services Section====== -->
+        <section class="government-service">
+            <div class="container">
+                <div class="section-title">
+                    <div class="semi-title" data-aos="fade-up">
+                        <div class="animated-circles justify-content-center">
+                            <div class="small-circle-start"></div>
+                            <div class="title">Our City Government Services</div>
+                            <div class="small-circle-end"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="title text-center mb-5" data-aos="fade-up">
+                    <h2 class="cssanimation lePopUp sequence"> Merits of Our RailMadad Website</h2>
+                </div>
+                <!-- card -->
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                    <div class="col" data-aos="fade-up">
+                        <div class="card h-100 border-0 rounded-0">
+                            <img src="images/01_home/goverment-service/1.png" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <a href="service-detail.html">
+                                    <h4 class="card-title">Faster Complaint Processing</h4>
+                                </a>
+                                <p class="card-text">The AI automatically checks if the uploaded image is clear or blurry, helping resolve complaints faster. </p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="col" data-aos="fade-up">
+                        <div class="card h-100 border-0 rounded-0">
+                            <img src="images/01_home/goverment-service/2.png" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <a href="service-detail.html">
+                                    <h4 class="card-title">Easy to Use</h4>
+                                </a>
+                                <p class="card-text">The website has simple forms for logging in, signing up, and submitting complaints, making it user-friendly for all types of users..</p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="col" data-aos="fade-up">
+                        <div class="card h-100 border-0 rounded-0">
+                            <img src="images/01_home/goverment-service/3.png" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <a href="service-detail.html">
+                                    <h4 class="card-title">Automated Image Checking</h4>
+                                </a>
+                                <p class="card-text">AI ensures only clear images are submitted, so complaints are handled more efficiently without needing manual checks. </p>
+                            </div>
+                    
+                        </div>
+                    </div>
+                    <div class="col" data-aos="fade-up">
+                        <div class="card h-100 border-0 rounded-0">
+                            <img src="images/01_home/goverment-service/4.png"
+                                class="card-img-top img-fluid" alt="...">
+                            <div class="card-body">
+                                <a href="service-detail.html">
+                                    <h4 class="card-title">Clear Data Collection</h4>
+                                </a>
+                                <p class="card-text">Users can submit detailed information and images about their complaints, making it easier to understand and resolve issues. </p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="col" data-aos="fade-up">
+                        <div class="card h-100 border-0 rounded-0">
+                            <img src="images/01_home/goverment-service/5.png" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <a href="service-detail.html">
+                                    <h4 class="card-title">Instant Feedback</h4>
+                                </a>
+                                <p class="card-text">The system gives instant alerts if something is wrong with the complaint (like a blurry image), so users know immediately and can fix it. </p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="col" data-aos="fade-up">
+                        <div class="card h-100 border-0 rounded-0">
+                            <img src="images/01_home/goverment-service/6.png" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <a href="service-detail.html">
+                                    <h4 class="card-title">Organized Complaint Types</h4>
+                                </a>
+                                <p class="card-text"> Users can select the type of complaint from a list, which helps organize and manage complaints better.</p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="col" data-aos="fade-up">
+                        <div class="card h-100 border-0 rounded-0">
+                            <img src="images/01_home/goverment-service/7.png" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <a href="service-detail.html">
+                                    <h4 class="card-title">Secure Login</h4>
+                                </a>
+                                <p class="card-text">The login and signup process uses OTPs to ensure that only authorized users can submit complaints, making it secure. </p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="col" data-aos="fade-up">
+                        <div class="card h-100 border-0 rounded-0">
+                            <img src="images/01_home/goverment-service/8.png" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <a href="service-detail.html">
+                                    <h4 class="card-title">Handles Growth</h4>
+                                </a>
+                                <p class="card-text">The technology used makes the system scalable, meaning it can grow and handle more users and complaints over time. </p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ======Our Dedicated Investigators======= -->
+        <section class="our-investigators ">
+            <div class="container">
+                <div class="section-title">
+                    <div class="semi-title" data-aos="fade-up">
+                        <div class="animated-circles justify-content-center">
+                            <div class="small-circle-start"></div>
+                            <div class="title">Check types of complaints</div>
+                            <div class="small-circle-end"></div>
+                        </div>
+                    </div>
+                    <div class="title text-center mb-5" data-aos="fade-up">
+                        <h2 class="cssanimation lePopUp sequence">COMPLAINTS </h2>
+                    </div>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                    <div class="col" data-aos="fade-right">
+                        <div class="card h-100 border-0">
+                            <img src="images/multiple-use/investigator/david.jpg" width="50px" height="50px" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <ul class="social-links hideLink">
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-vimeo-v"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-instagram"></i></a></li>
+                                </ul>
+                                
+                                <div class="info mt-1 px-2 py-3">
+                                    <a href="#">
+                                        <h5 class="card-title tow text-white ps-3 m-0">Cleanliness</h5>
+                                    </a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+
+                    <div class="col" data-aos="fade-right">
+                        <div class="card h-100 border-0">
+                            <img src="images/multiple-use/investigator/brawn.jpg" width="50px" height="50px" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <ul class="social-links hideLink">
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-vimeo-v"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-instagram"></i></a></li>
+                                </ul>
+                                
+                                <div class="info mt-1 px-2 py-3">
+                                    <a href="#">
+                                        <h5 class="card-title tow text-white ps-3 m-0">Food</h5>
+                                    </a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col" data-aos="fade-left">
+                        <div class="card h-100 border-0">
+                            <img src="images/multiple-use/investigator/marla.jpg"  width="50px" height="50px"  class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <ul class="social-links hideLink">
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-vimeo-v"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-instagram"></i></a></li>
+                                </ul>
+                                
+                                <div class="info mt-1 px-2 py-3">
+                                    <a href="#">
+                                        <h5 class="card-title tow text-white ps-3 m-0">Washrooms</h5>
+                                    </a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col" data-aos="fade-left">
+                        <div class="card h-100 border-0">
+                            <img src="images/multiple-use/investigator/mike.jpg" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <ul class="social-links hideLink">
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-vimeo-v"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-instagram"></i></a></li>
+                                </ul>
+            
+                                <div class="info mt-1 px-2 py-3">
+                                    <a href="#">
+                                        <h5 class="card-title tow text-white ps-3 m-0">Staff Behavior</h5>
+                                    </a>
+            
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  Copy code of complaint-->
+
+        <section class="our-investigators ">
+            <div class="container">
+                <div class="section-title">
+                    <div class="semi-title" data-aos="fade-up">
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                    <div class="col" data-aos="fade-right">
+                        <div class="card h-100 border-0">
+                            <img src="images/multiple-use/investigator/1.png" width="50px" height="50px" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <ul class="social-links hideLink">
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-vimeo-v"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-instagram"></i></a></li>
+                                </ul>
+                                
+                                <div class="info mt-1 px-2 py-3">
+                                    <a href="#">
+                                        
+                                        <h5 class="card-title tow text-white ps-3 m-0">Women Safety</h5>
+                                    </a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+
+                    <div class="col" data-aos="fade-right">
+                        <div class="card h-100 border-0">
+                            <img src="images/multiple-use/investigator/2.png" width="50px" height="50px" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <ul class="social-links hideLink">
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-vimeo-v"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-instagram"></i></a></li>
+                                </ul>
+                                
+                                <div class="info mt-1 px-2 py-3">
+                                    <a href="#">
+                                        <h5 class="card-title tow text-white ps-3 m-0">Corruption</h5>
+                                    </a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col" data-aos="fade-left">
+                        <div class="card h-100 border-0">
+                            <img src="images/multiple-use/investigator/3.png"  width="50px" height="50px"  class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <ul class="social-links hideLink">
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-vimeo-v"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-instagram"></i></a></li>
+                                </ul>
+                                
+                                <div class="info mt-1 px-2 py-3">
+                                    <a href="#">
+                                        <h5 class="card-title tow text-white ps-3 m-0">Availability</h5>
+                                    </a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col" data-aos="fade-left">
+                        <div class="card h-100 border-0">
+                            <img src="images/multiple-use/investigator/4.png" class="card-img-top img-fluid"
+                                alt="...">
+                            <div class="card-body">
+                                <ul class="social-links hideLink">
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-vimeo-v"></i></a></li>
+                                    <li><a href="#" target="_blank" rel="noopener noreferrer"><i
+                                                class="fa-brands fa-instagram"></i></a></li>
+                                </ul>
+            
+                                <div class="info mt-1 px-2 py-3">
+                                    <a href="#">
+                                        <h5 class="card-title tow text-white ps-3 m-0">Catering</h5>
+                                    </a>
+            
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- end -->
+
+        
+        <!-- ======Best City Government & Municipal Service Based On USA====== -->
+        <section class="best-city-government remove-div one-second" data-aos="fade-up">
+            <div class="images-and-overlay">
+                <img class="img-fluid" src="images/01_home/best-city/image-footer.jpg" alt="best-city">
+                <div class="overlay"></div>
+            </div>
+            <div class="container">
+                <div class="city-content">
+                    <div class="home-pages-video-popup text-center">
+                        <button onclick="videoPlayBtnOneSecond()" id="video-play-btn_one-second"
+                            class="video-play-btn one-second"><i class="bi bi-play"></i></button>
+                        <div class="video-modal-wrapper one-second">
+                            <div class="video-modal-content one-second">
+                                <span onclick="videoCloseBtnOneSecond()"
+                                    class="video-close-btn one-second">&times;</span>
+                                <video class="web-video one-second" controls>
+                                    <source src="videos/cityWall.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="city-title" data-aos="fade-up">
+                        <h2 class="text-white text-center "> <span class="cssanimation lePopUp sequence">Most Relevant and Frequent Asked questions</span> <br>
+                            <span class="cssanimation lePopUp sequence">FAQs
+                        </span>
+                        </h2>
+                    </div>
+                    <div class="city-service-list">
+                        <div class="row city-footer-content">
+                            <div class="col-12 col-md-6 col-lg-4" data-aos="fade-right">
+                                <ul>
+
+                                    <li class="hove">
+                                        <a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>What is RailMadad AI-Powered Complaint Management?</span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li>
+                                        <a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>What kind of complaints can I submit ?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>What kind of suggestion can I submit ?</span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer"> <span>What details do I need to log in the system ?</span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>Are both, Mobile number and email Id, mandatory to login into the system?</span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4" data-aos="fade-down">
+
+                                <ul>
+                                    <li class="hove"><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>Do I have to provide my PNR details in train complaint ?</span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>Can I attach a supporting document along with the complaint or suggestion ?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>How do I register on the website?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span> Can I file a complaint without logging in?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>How does AI help in the complaint management system?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    
+                                </ul>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4" data-aos="fade-left">
+                                <ul>
+                                    <li class="hove"><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>What technologies are used in this project?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>What happens after submitting a complaint?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>Can I track my complaint status?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer"> <span>Is the website secure?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    <li><a href="service.html" target="_blank" rel="noopener noreferrer">
+                                            <span>Can I edit or delete a complaint after submitting it?
+                                            </span>
+                                            <i class="bi bi-chevron-right float-end me-2"></i></a>
+                                        <div class="divide-row"></div>
+                                    </li>
+                                    
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+                              
+                       
+        <!-- =====Explore our beautiful city highlights photos===== -->
+        <section class="" data-aos="fade-up">
+            <div class="city-highlights-photos">
+                <div class="container-fluid">
+                    <div class="section-title">
+                        <div class="Portfolio-header">
+                            <div class="semi-title" data-aos="fade-up">
+                                <div class="animated-circles">
+                                    <div class="small-circle-start"></div>
+                                    
+                                    <div class="small-circle-end"></div>
+                                </div>
+                            </div>
+                            <div class="title-link">
+                                <div class="title col-12 col-md-6 ">
+                                    <h2 class="text-white"> <span class="cssanimation lePopUp sequence">Various Complaint
+                                            </span> <br>
+                                        <span class="cssanimation lePopUp sequence">You can registers</span>
+                                    </h2>
+                                </div>
+                                <div class="visit-link cityWall-btn col-12 col-md-6">
+                                    <a class="" href="form.html">Visit grievance-form <img
+                                            src="images/multiple-use/beautiful-city/right.gif" alt=""
+                                            class="img-fluid "></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 row-cols-lg-4 row-cols-xl-4 g-3">
+                        <div class="col" data-aos="fade-right">
+                            <div class="card border-0 ">
+                                <img class="img-fluid " src="images/multiple-use/beautiful-city/1.jpg" alt="">
+                                <div class="image-title d-flex align-items-center ">
+                                   
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" data-aos="fade-up">
+                            <div class="card border-0 ">
+                                <img class="img-fluid " src="images/multiple-use/beautiful-city/2.jpg" alt="">
+                                <div class="image-title d-flex align-items-center ">
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" data-aos="fade-down">
+                            <div class="card border-0 ">
+                                <img class="img-fluid " src="images/multiple-use/beautiful-city/3.jpg" alt="">
+                                <div class="image-title d-flex align-items-center ">
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" data-aos="fade-left">
+                            <div class="card border-0 ">
+                                <img class="img-fluid " src="images/multiple-use/beautiful-city/4.jpg" alt="">
+                                <div class="image-title d-flex align-items-center ">
+                                    
+                                    <div class="button-background-color"><a href="projects-details.html"><i
+                                                class="bi bi-chevron-double-right"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    <!-- jQuery js -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- letter animation -->
+    <script src="js/plugins/letteranimation.min.js"></script>
+    <!-- AOS animation -->
+    <script src="../../../../unpkg.com/aos%403.0.0-beta.6/dist/aos.js"></script>
+    <!-- font awesome -->
+    <script src="js/all.min.js"></script>
+    <!-- slick slider JS -->
+    <script src="js/plugins/slick.js"></script>
+    <script src="js/plugins/slick.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- custom js -->
+    <script src="js/app.js"></script>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-login-modal">&times;</span>
+            <iframe src="login.html"></iframe>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signup-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-signup-modal">&times;</span>
+            <iframe src="signup.html"></iframe>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2019 RailMadad. All Rights Reserved.</p>
+    </footer>
+</body>
+<!-- Mirrored from devsaidul.com/tm2/html/citywall/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 23 Jan 2025 07:50:34 GMT -->
+</html>

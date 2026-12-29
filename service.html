@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from devsaidul.com/tm2/html/citywall/service.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 23 Jan 2025 07:51:49 GMT -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>city Wall</title>
+    <!-- fav icon link -->
+    <link rel="shortcut icon" href="images/fav-icon/fav-logo.png" type="image/x-icon">
+    <!-- font awesome-->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&amp;family=Jost:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;family=Raleway:ital,wght@0,100..900;1,100..900&amp;family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&amp;display=swap"
+        rel="stylesheet">
+    <!-- Link slick slider CSS -->
+    <link rel="stylesheet" href="css/slick.css">
+    <link rel="stylesheet" href="css/slick-theme.css">
+    <!-- letter animation -->
+    <link rel="stylesheet" href="css/cssanimation.min.css">
+    <!-- lordicon icons animation -->
+    <script src="../../../../cdn.lordicon.com/lordicon.js"></script>
+    <!-- AOS animation -->
+    <link href="../../../../unpkg.com/aos%402.3.1/dist/aos.css" rel="stylesheet">
+    <!-- bootstrap icons -->
+    <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/bootstrap-icons%401.11.3/font/bootstrap-icons.min.css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- css link -->
+    <link rel="stylesheet" href="css/style.min.css">
+ <!-- Google Fonts -->
+ <link rel="preconnect" href="https://fonts.googleapis.com/">
+ <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* General styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        /* Floating header */
+        .floating-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #fafcfd;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .header-logo {
+            height: 50px;
+        }
+
+        .actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .action-btn {
+            padding: 10px 15px;
+            border: none;
+            background-color: maroon;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 20px;
+            width: 400px;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .close-btn:hover {
+            color: red;
+        }
+
+        iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+
+        /* ===== HEADER STYLES ===== */
+        .floating-header {
+            position: fixed; /* Keeps the header at the top */
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #ffffff; /* White background */
+            padding: 15px 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            z-index: 1000;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+        }
+
+        .header-logo {
+            height: 50px;
+            margin-right: 15px;
+        }
+
+        .header-center {
+            flex-grow: 1;
+            text-align: left;
+        }
+
+        .header-center .title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+            color: #000;
+        }
+
+        .header-center .tagline {
+            font-size: 14px;
+            color: #444;
+        }
+
+        .actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: nowrap;
+        }
+
+        .action-btn {
+            padding: 10px 15px;
+            border: none;
+            background-color: maroon;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .action-btn:hover {
+            background-color: #8b0000; /* Darker maroon for hover effect */
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="floating-header">
+        <div class="header-left">
+            <img src="images\multiple-use\header\logo.png" alt="Government Logo" class="header-logo">
+        </div>
+        <div class="header-center">
+            <h1 class="title"><span class="railmadad-text">RailMadad</span></h1>
+            <p class="tagline">For Inquiry, Assistance & Grievance Redressal</p>
+        </div>
+        <div class="header-right">
+            <div class="actions">
+                <a href="login.html"><button class="action-btn login-btn">Log In</button></a>
+                <a href="signup.html"><button class="action-btn signup-btn">Sign Up</button></a>
+               
+                <a href="service.html"><button class="action-btn signup-btn">About Us</button></a>
+                <a href="form.html"><button class="action-btn signup-btn">Grievance Form</button></a>
+                <a href="complaint.html"><button class="action-btn signup-btn">Complaints</button></a>
+                <a href="user_dashboard.php"><button class="action-btn">Track Complaint Status</button> </a>
+                <a href="admin_login.html"><button class="action-btn signup-btn">Admin Login</button></a>
+            </div>
+        </div>
+    </header>     
+    <!-- =========main section========= -->
+    <main class="service">
+     
+        <!-- =====Good words From People=====-->
+        <section class="our-testimonials" data-aos="fade-up">
+            <div class="container">
+                <div class="section-title">
+                    <div class="semi-title" data-aos="fade-up">
+                        <div class="animated-circles justify-content-center">
+                            <div class="small-circle-start"></div>
+                            <div class="title">FAQs</div>
+                            <div class="small-circle-end"></div>
+                        </div>
+                    </div>
+                    <div class="title text-center mb-5">
+                        <h2 class="cssanimation lePopUp sequence">Most Relevant and Frequent Asked questions
+                            FAQs</h2>
+                    </div>
+                </div>
+                <div class="testimonial-slider">
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                           
+                            <p class="py-3"><h4><b>1. What is RailMadad AI-Powered Complaint Management?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Answer: It is a web-based complaint management system that uses AI to validate images and categorize complaints for efficient processing.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+        
+                            <p class="py-3"><h4><b>2. What kind of complaints can I submit ?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : Any complaint relating only to 'Train' or 'Station' can be lodged.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                            <p class="py-3"><h4><b>3. What kind of suggestion can I submit ?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : Any suggestion relating only to 'Train' or 'Station' can be submitted.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+            
+                            <p class="py-3"><h4><b>4. What details do I need to log in the system ?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : You are required to enter your valid email id. A One Time Password (OTP) will be sent to the Email Id which needs to be entered. (This Procedure is followed to ensure that the complaint / suggestion is being lodged with valid identity.)</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                    
+                            <p class="py-3"><h4><b>5. Are both, Mobile number and email Id,  mandatory to login into the system?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : No. Any one of them will do.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                           
+                            <p class="py-3"><h4><b>6. Do I have to provide my PNR details in train complaint ?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : Yes. PNR details help in correct assignment of a complaint for swift resolution</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                            <p class="py-3"><h4><b>7. Can I attach a supporting document along with the complaint or suggestion ?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : Yes. A facility has been provided to upload only .jpg, .jpeg & .png files as supplementary document you desire along with your complaint / suggestion. Uploading can be done with click on 'Choose File' button.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                           
+                            <p class="py-3"><h4><b>8. How do I register on the website?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans :  Click on the Signup page, enter your name, email or mobile number, create a password, confirm it, enter the OTP sent to your registered contact, and submit.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                            <p class="py-3"><h4><b>9. Can I file a complaint without logging in?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : No, users need to log in to file complaints. However, guest users can browse FAQs and general information.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                            <p class="py-3"><h4><b>10. How does AI help in the complaint management system?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : The AI model checks if the uploaded image is blurry or clear. If blurry, an alert is shown to the user for re-uploading a better image.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                            <p class="py-3"><h4><b>11. What technologies are used in this project?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : The frontend is built using HTML, CSS, and JavaScript, while the backend uses Python, Flask, MySQL, PHP, and OpenCV for AI processing.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                            <p class="py-3"><h4><b>12. What happens after submitting a complaint?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : If the image is clear, the complaint is categorized based on the selected type and displayed in the complaint section under the respective category.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                            <p class="py-3"><h4><b>13. Can I track my complaint status?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : Currently, the system allows users to view submitted complaints, and future updates may include real-time status tracking.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                            <p class="py-3"><h4><b>14. Is the website secure?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : Yes, user data is stored securely in a MySQL database, and OTP authentication is used for account security.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+
+                    <div class="card border-0 rounded-0 m-3 ">
+                        <div class="testi-single-box p-4">
+                            <p class="py-3"><h4><b>15. Can I edit or delete a complaint after submitting it?</b></h4></p>
+                            <ul class="d-flex column-gap-2 pt-2">
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-fill"></i></li>
+                                <li><i class="bi bi-star-half"></i></li>
+                            </ul>
+                            <div class="name-title">
+                                <p>Ans : Currently, complaints cannot be edited or deleted once submitted, but future updates may include this feature.</p>
+                            </div>
+                        </div>
+                        <span class="small-box-border"></span>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+
+
+
+
+
+
+
+    
+
+    <!-- =====Footer section===== -->
+    <footer>
+       
+         
+        
+        
+      
+    </footer>
+
+    <!-- jQuery js -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- letter animation -->
+    <script src="js/plugins/letteranimation.min.js"></script>
+    <!-- AOS animation -->
+    <script src="../../../../unpkg.com/aos%403.0.0-beta.6/dist/aos.js"></script>
+    <!-- font awesome -->
+    <script src="js/all.min.js"></script>
+    <!-- slick slider JS -->
+    <script src="js/plugins/slick.js"></script>
+    <script src="js/plugins/slick.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- custom js -->
+    <script src="js/app.js"></script>
+</body>
+
+
+<!-- Mirrored from devsaidul.com/tm2/html/citywall/service.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 23 Jan 2025 07:51:56 GMT -->
+</html>
